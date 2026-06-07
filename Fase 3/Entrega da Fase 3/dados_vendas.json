@@ -1,0 +1,14 @@
+[
+  {"data": "2026-01-10", "produto": "PROD_A", "quantidade": 15, "valor_unitario": 50.0},
+  {"data": "2026-01-22", "produto": "PROD_B", "quantidade": 8, "valor_unitario": 120.0},
+  {"data": "2026-02-05", "produto": "PROD_A", "quantidade": 22, "valor_unitario": 55.0},
+  {"data": "2026-02-18", "produto": "PROD_C", "quantidade": 10, "valor_unitario": 200.0},
+  {"data": "2026-03-12", "produto": "PROD_B", "quantidade": 30, "valor_unitario": 100.0},
+  {"data": "2026-03-25", "produto": "PROD_A", "quantidade": 18, "valor_unitario": 50.0},
+  {"data": "2026-04-03", "produto": "PROD_C", "quantidade": 15, "valor_unitario": 250.0},
+  {"data": "2026-04-19", "produto": "PROD_B", "quantidade": 12, "valor_unitario": 110.0},
+  {"data": "2026-05-15", "produto": "PROD_A", "quantidade": 40, "valor_unitario": 50.0},
+  {"data": "2026-05-28", "produto": "PROD_C", "quantidade": 8, "valor_unitario": 250.0},
+  {"data": "2026-06-02", "produto": "PROD_A", "quantidade": 55, "valor_unitario": 50.0},
+  {"data": "2026-06-05", "produto": "PROD_B", "quantidade": 25, "valor_unitario": 105.0}
+]
